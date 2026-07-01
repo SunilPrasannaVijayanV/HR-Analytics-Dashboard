@@ -1,0 +1,7 @@
+# Ignore archive directories containing other datasets
+archive/
+archive (1)/
+
+# Power BI temp files
+*.tmp
+*.~tmp
